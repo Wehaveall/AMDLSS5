@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: AMDLSS5 Discord
+    url: https://discord.gg/9k5gvYR4
+    about: Questions, help with setup and sharing results. Bug reports are welcome here as issues.

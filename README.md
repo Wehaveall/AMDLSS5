@@ -8,6 +8,8 @@ the mod menu.
 
 **Supported games: see [COMPATIBLE_GAMES.md](COMPATIBLE_GAMES.md)** (the list keeps growing, with the setting each game needs).
 
+**Community: join the [AMDLSS5 Discord](https://discord.gg/9k5gvYR4)** to follow development, ask questions and share your results.
+
 **Source code status.** This repository currently holds the 1.6.1 source (original credits kept in the files). The 2.x source
 is being cleaned up and will be published here in stages, starting with the 2.5 integration code (MIT). A few parts will stay
 closed: NVIDIA's network data, third-party binaries such as the Apex frame generator, and some proprietary engine components.
@@ -89,6 +91,11 @@ non-commercial use only), Neural Apex, REFramework, AMD FidelityFX and the other
 licenses; see `THIRD_PARTY_NOTICES.txt` in the package.
 
 If you use or share the mod, please credit **AMDLSS5**. Thank you!
+
+## Community
+
+Questions, results, screenshots and game requests are welcome on the [AMDLSS5 Discord](https://discord.gg/9k5gvYR4).
+Bug reports can also be opened here as GitHub issues.
 
 ## Support the project
 
