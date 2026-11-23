@@ -27,6 +27,7 @@ menu (**End**). Turn the game's own frame generation off first; the mod never ru
 | Nioh 3 | Tested | Choose **XeSS** in Advanced Resolution settings and confirm | Should work (not re-tested on 2.5) |
 | Grand Theft Auto V Enhanced | Tested — **Story Mode, offline only** | Choose FSR. BattlEye **off** (Rockstar Games Launcher > Settings > Grand Theft Auto V Enhanced > disable BattlEye, or `-nobattleye`). **Never go online with the mod.** | Yes |
 | Stellar Blade (demo) | Supported in 1.6 — not re-tested on 2.5 | Choose FSR | Not tested |
+| Teardown | Reported working by a user — not tested by me yet | Settings not confirmed yet; reports on [Discord](https://discord.gg/9k5gvYR4) are welcome | Not tested |
 | Other 32-bit Direct3D 9 games | Experimental | The installer can set up the same bridge as Batman and says clearly that only Batman was tried | — |
 
 Not supported: games with anti-cheat (except official offline modes such as GTA V Story Mode), Vulkan and OpenGL games, and
