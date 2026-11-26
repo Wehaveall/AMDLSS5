@@ -39,7 +39,10 @@ Not tested by the developer yet. These are user reports; settings and results ma
 | Game | Mod version | GPU | User report | Neural Apex |
 |---|---|---|---|---|
 | **Hitman: World of Assassination** | 2.5.0 | RX 9070 | 4K, everything maxed with Ray Tracing, around 55–80 FPS; 5 hours of play without a single crash | Not reported |
-| Teardown | — | — | Reported working; settings not confirmed yet | Not reported |
+| Teardown | 2.5.0 | RX 7900 XTX | Runs smoothly | Not reported |
+| Star Wars Galactic Racer | 2.5.0 | RX 9070 XT | Works, no errors | Yes (2x) |
+| S.T.A.L.K.E.R. 2 | 2.5.0 | RX 9070 XT | Neural network turns on at 4K; changing the in-game preset can drop the FPS | No — stays on "Pending" |
+| BeamNG.drive | 2.5.0 | — | Works in daytime; at night the network turns off and artifacts appear | Not reported |
 
 Not supported: games with anti-cheat (except official offline modes such as GTA V Story Mode), Vulkan and OpenGL games, and
 games that output to an 8- or 10-bit display format (they get only the FSR image). Cyber Engine Tweaks also uses
