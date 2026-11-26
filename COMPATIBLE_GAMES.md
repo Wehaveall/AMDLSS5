@@ -8,6 +8,8 @@ menu (**End**). Turn the game's own frame generation off first; the mod never ru
 
 **Recommended in every game:** set the game's upscaler sharpening (FSR / DLSS / XeSS "Sharpness") to **0 / Off**.
 
+## Tested by the developer
+
 | Game | Status | In-game setting | Neural Apex |
 |---|---|---|---|
 | **Baldur's Gate 3** | **New in 2.5** — tested | Start the **DirectX 11** version, choose **FSR 2.2**. Network key is **Ctrl+F10** (F10 alone stays with the game); **End** opens the menu. Exclusive fullscreen becomes borderless. | Yes (2x–6x) |
@@ -27,8 +29,17 @@ menu (**End**). Turn the game's own frame generation off first; the mod never ru
 | Nioh 3 | Tested | Choose **XeSS** in Advanced Resolution settings and confirm | Should work (not re-tested on 2.5) |
 | Grand Theft Auto V Enhanced | Tested — **Story Mode, offline only** | Choose FSR. BattlEye **off** (Rockstar Games Launcher > Settings > Grand Theft Auto V Enhanced > disable BattlEye, or `-nobattleye`). **Never go online with the mod.** | Yes |
 | Stellar Blade (demo) | Supported in 1.6 — not re-tested on 2.5 | Choose FSR | Not tested |
-| Teardown | Reported working by a user — not tested by me yet | Settings not confirmed yet; reports on [Discord](https://discord.gg/9k5gvYR4) are welcome | Not tested |
 | Other 32-bit Direct3D 9 games | Experimental | The installer can set up the same bridge as Batman and says clearly that only Batman was tried | — |
+
+## Reported working by users
+
+Not tested by the developer yet. These are user reports; settings and results may vary. More reports on
+[Discord](https://discord.gg/9k5gvYR4) are welcome.
+
+| Game | Mod version | GPU | User report | Neural Apex |
+|---|---|---|---|---|
+| **Hitman: World of Assassination** | 2.5.0 | RX 9070 | 4K, everything maxed with Ray Tracing, around 55–80 FPS; 5 hours of play without a single crash | Not reported |
+| Teardown | — | — | Reported working; settings not confirmed yet | Not reported |
 
 Not supported: games with anti-cheat (except official offline modes such as GTA V Story Mode), Vulkan and OpenGL games, and
 games that output to an 8- or 10-bit display format (they get only the FSR image). Cyber Engine Tweaks also uses
