@@ -43,6 +43,7 @@ Not tested by the developer yet. These are user reports; settings and results ma
 | Star Wars Galactic Racer | 2.5.0 | RX 9070 XT | Works, no errors | Yes (2x) |
 | S.T.A.L.K.E.R. 2 | 2.5.0 | RX 9070 XT | Neural network turns on at 4K; changing the in-game preset can drop the FPS | No — stays on "Pending" |
 | BeamNG.drive | 2.5.0 | RX 7900 XTX | Works in daytime; at night the network turns off and artifacts appear | Not reported |
+| Silent Hill 2 (Remake) | 2.5.0 | RX 7800 XT | Mod works | Problems reported — under investigation |
 
 Not supported: games with anti-cheat (except official offline modes such as GTA V Story Mode), Vulkan and OpenGL games, and
 games that output to an 8- or 10-bit display format (they get only the FSR image). Cyber Engine Tweaks also uses
