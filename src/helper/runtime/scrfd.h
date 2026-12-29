@@ -50,8 +50,8 @@ public:
         ctx_=&f;call_=[](void* c,int i){(*static_cast<F*>(c))(i);};
         feitas_.store(0,std::memory_order_relaxed);
         const std::uint32_t g=++geracao_;estado_.store(std::uint64_t(g)<<32|std::uint64_t(unsigned(nt))<<16,std::memory_order_release);
-        gen_.store(g,std::memory_order_release);
-        if(dormindo_.load(std::memory_order_acquire)>0){std::lock_guard<std::mutex> l(m_);cv_.notify_all();}
+        gen_.store(g,std::memory_order_seq_cst);
+        if(dormindo_.load(std::memory_order_seq_cst)>0){std::lock_guard<std::mutex> l(m_);cv_.notify_all();}
         trabalha(g);
 
         for(int giros=0;feitas_.load(std::memory_order_acquire)<nt;)if(++giros<4000)_mm_pause();else std::this_thread::yield();
@@ -73,8 +73,8 @@ private:
             unsigned g;int giros=0;
             while((g=gen_.load(std::memory_order_acquire))==vista&&!sair_.load(std::memory_order_acquire)){
                 if(++giros<4000){_mm_pause();continue;}
-                std::unique_lock<std::mutex> l(m_);dormindo_.fetch_add(1,std::memory_order_acq_rel);
-                cv_.wait(l,[&]{return gen_.load(std::memory_order_acquire)!=vista||sair_.load(std::memory_order_acquire);});
+                std::unique_lock<std::mutex> l(m_);dormindo_.fetch_add(1,std::memory_order_seq_cst);
+                cv_.wait(l,[&]{return gen_.load(std::memory_order_seq_cst)!=vista||sair_.load(std::memory_order_acquire);});
                 dormindo_.fetch_sub(1,std::memory_order_acq_rel);giros=0;}
             if(sair_.load(std::memory_order_acquire))return;
             vista=g;trabalha(g);}
